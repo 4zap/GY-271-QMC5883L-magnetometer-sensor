@@ -13,6 +13,6 @@ To read this sensor from i2c bus via python just install
 
 sudo pip3 install adafruit-blinka adafruit-circuitpython-qmc5883p
 
-to get it running.
+to get it running. Use get_data.py to read sensor and print values in terminal.
 
 
