@@ -9,7 +9,7 @@ GY-271 QMC5883L magenetometer sensor is sold at some marketplaces, but it is a Q
 i2cdetect -y 1
 ```
 
-i2cdetect will output 0x2C as address. Clear sign, its a P, not a L. 
+i2cdetect will output 0x2C as address. Clear sign, its a P, not L. 
 
 There is a adafruit library available https://learn.adafruit.com/adafruit-qmc5883p-triple-axis-magnetometer?view=all
 
