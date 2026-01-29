@@ -21,4 +21,10 @@ sudo pip3 install adafruit-blinka adafruit-circuitpython-qmc5883p
 
 to get it running. Use get_data.py to read sensor and print values in terminal.
 
+Adjust magnetic variation for nautic applications according to your current geo location at line 12
+```python
+MAG_DECL_DEG = 3.0
+```
+You can calculate this variation at https://www.ngdc.noaa.gov/geomag/calculators/magcalc.shtml
+
 
