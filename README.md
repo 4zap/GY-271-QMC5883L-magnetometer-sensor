@@ -1,2 +1,20 @@
 # GY-271-QMC5883L-
 GY-271 QMC5883L connected to a raspberry pi
+
+
+
+GY-271 QMC5883L is sold at some marketplaces, but it is a QMC5883P! 
+
+i2cdetect -y 1
+
+will output 0x2C as address. Clear sign, its a P, not a L. 
+
+There is a adafruit library available https://learn.adafruit.com/adafruit-qmc5883p-triple-axis-magnetometer?view=all
+
+To read this sensor from i2c bus via python just install
+
+sudo pip3 install adafruit-blinka adafruit-circuitpython-qmc5883p
+
+to get it running.
+
+
