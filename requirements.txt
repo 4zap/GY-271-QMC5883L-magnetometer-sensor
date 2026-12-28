@@ -1,0 +1,2 @@
+adafruit-blinka
+adafruit-circuitpython-qmc5883p==1.0.4
