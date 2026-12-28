@@ -478,7 +478,7 @@ Run the test suite:
 
 Local test result: 23 of 23 tests passed.
 
-GitHub Actions is configured to test Python 3.9 through
+GitHub Actions is configured to test Python 3.10 through
 3.14 on every push and pull request.
 
 Hardware validation completed on a Raspberry Pi:
